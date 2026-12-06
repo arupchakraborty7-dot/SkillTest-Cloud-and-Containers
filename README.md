@@ -46,26 +46,45 @@ Microservices/
 Each service folder also contains `app.js` and `package.json`.
 ## Setup
 Build Docker files
+
 User-Service
+
 **📸 Screenshot 1:** `screenshots/user_dockerfile.png`
+
 Product-Service
+
 **📸 Screenshot 2:** `screenshots/product_dockerfile.png`
+
 Order-Service
+
 **📸 Screenshot 3:** `screenshots/order_dockerfile.png`
+
 Gateway-Service
+
 **📸 Screenshot 4:** `screenshots/gateway_dockerfile.png`
 
 Docker Compose yaml file
+
 **📸 Screenshot 5:** `screenshots/Docker_compose_yaml.png`
 
 Docker Compose and running status
+
 **📸 Screenshot 6:** `screenshots/docker_compose_and_ps.png`
+
 **📸 Screenshot 7:** `screenshots/container_logs.png`
+
 **📸 Screenshot 8:** `screenshots/docker_images.png`
+
 **📸 Screenshot 9:** `screenshots/running_containers.png`
+
 **📸 Screenshot 10:** `screenshots/docker_networks.png`
+
 **📸 Screenshot 11:** `screenshots/network_inspect.png`
 
+
 ## Tested Each Service
+
 **📸 Screenshot 12:** `app_test.png`
+
 **📸 Screenshot 13:** `gateway-list-orders.png`
+
